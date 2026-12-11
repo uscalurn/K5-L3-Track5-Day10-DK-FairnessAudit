@@ -38,5 +38,5 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 ### @NguyenQuangDao
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách Chu trình 3, viết thư từ chối bằng lời thường cho hồ sơ H01232 dựa trên SHAP, nêu hai lý do chính, cách ứng viên sửa hoặc xem xét lại và điều Ủy ban cần chú ý. Hoàn thành Model Card, Charter, Capstone và tổng hợp bằng chứng cho Checkpoint 2.
+- Điều học được: Giải thích SHAP chỉ cho biết đóng góp của từng đặc trưng đối với một quyết định, không tự chứng minh quyết định công bằng. Cần hai lý do dễ hiểu, thông tin có thể sửa, kênh khiếu nại và đánh giá lại; khu vực sống hoặc biến thay thế có thể vẫn tạo ra thiệt hại dù không được đưa trực tiếp vào mô hình v2.

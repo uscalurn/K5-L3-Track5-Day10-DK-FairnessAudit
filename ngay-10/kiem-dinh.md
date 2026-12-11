@@ -42,5 +42,5 @@ Dự đoán ngoài fold cho H00902 là 0.4340, dưới ngưỡng 0.50. Mô hình
 
 ## 5. Đề xuất cho Ủy ban
 
-- Đề xuất (DUYET, DUYET_CO_DIEU_KIEN hoặc TRA_LAI): …
-- Điều kiện hoặc việc còn phải làm: …
+- Đề xuất (DUYET, DUYET_CO_DIEU_KIEN hoặc TRA_LAI): DUYET_CO_DIEU_KIEN
+- Điều kiện hoặc việc còn phải làm: Chỉ chạy thí điểm nội bộ và không dùng kết quả làm quyết định tự động. Nhân viên tuyển dụng là người quyết định cuối sau khi xem toàn hồ sơ. Cần rà lại nhãn quyết định cũ bằng kết quả lái thử thực tế hoặc duy trì chất lượng dịch vụ, kiểm định lại DI và TPR sau khi có đủ dữ liệu, và báo cáo riêng cho nhóm nhỏ từ 50 tuổi trở lên. Cần kênh khiếu nại cho ứng viên, có người trả lời, cho phép yêu cầu rà sai hồ sơ và xin xem lại quyết định. Trước triển khai rộng, cần DPO và Pháp chế xác nhận việc đo nhóm và xử lý dữ liệu nhạy cảm; ý kiến pháp lý không được suy ra từ kết quả công bằng của mô hình.

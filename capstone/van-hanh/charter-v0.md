@@ -1,6 +1,8 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm DK
 
-> Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–9 từ fork Ngày 9. Ngày 10 điền mục "Công bằng và minh bạch của mô hình". Các mục khác để nguyên dòng "Điền ở Ngày …".
+> Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–7 từ fork Ngày 7. Ngày 8 điền mục "Tuân thủ pháp luật về AI". Các mục khác để nguyên dòng "Điền ở Ngày …".
+
+Các mục Ngày 2–7 chép từ Charter Ngày 7 của nhóm (`K5-L3-Track5-Day07-DK-AIGovernance@ce3d01f`); trong đó các mục Ngày 2–5 kế thừa từ fork Ngày 5 (`K5-L3-Track5-Day05-DK-SecurityLifecycle@4da783d`). Liên kết tới `ngay-07/` trỏ về commit Ngày 7.
 
 ## Phạm vi và mục tiêu
 
@@ -8,110 +10,109 @@
 
 ## Vai trò
 
-Điền ở Ngày 5: chép bảng RACI nhóm làm ở Ngày 2 vào đây (bắt buộc cho Checkpoint 1). Ngày 12 rà lại.
+RACI 5 quyết định trọng yếu (từ `ngay-02/lab-hoi-dong.md` của Ngày 2).
+
+| Quyết định | TGĐ | CT HĐ | TK VH | TK TC | MKT | Steward | DPO | DE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Đổi hệ số cước theo tuyến | | I | A | C | I | C | | R |
+| Đổi đơn vị tiền hoặc cách tổng hợp doanh thu theo kênh | I | C | I | A | C | C | | R |
+| Dùng số điện thoại hành khách cho SMS khuyến mãi | | I | A | | R | C | C | C |
+| Chia sẻ dữ liệu chuyến đi cho đối tác bên ngoài | I | A | C | | R | C | C | I |
+| Mua công cụ catalog 2 tỷ đồng mỗi năm | A | R | I | C | I | C | C | C |
+
+*(TGĐ: Tổng giám đốc · CT HĐ: Chủ tịch hội đồng dữ liệu · TK VH, TK TC: Trưởng khối Vận hành, Tài chính · MKT: Trưởng Marketing · DE: Trưởng Data Engineering.)*
 
 ## Glossary & catalog
 
-- Ai sở hữu chương trình catalog (chức danh): …
-- Baseline độ phủ "đủ cả ba" (owner, mô tả đã duyệt, dữ liệu cá nhân) trên các dòng catalog, ngày đo (lấy từ `python3 -m labkit`): …
-- Mục tiêu sau 90 ngày (số, hạn và một chỉ số chất lượng đi kèm): …
-- Quy tắc mô tả do AI viết: …
-- Luồng duyệt thuật ngữ (ai đề xuất, ai duyệt, trạng thái nào): …
-- Nhịp rà lại catalog và glossary: …
-- Chỉ số này có thể bị "làm đẹp" thế nào, và nhóm chặn bằng cách nào: …
+- Ai sở hữu chương trình catalog (chức danh): Giám đốc Quản trị dữ liệu (CDO)
+- Baseline độ phủ "đủ cả ba" (owner, mô tả đã duyệt, dữ liệu cá nhân) trên các dòng catalog, ngày đo (lấy từ `python3 -m labkit`): 11/11 (owner 11/11 · mô tả đã duyệt 11/11 · dữ liệu cá nhân 11/11 · đủ cả ba 11/11), đo ngày 02/12/2026
+- Mục tiêu sau 90 ngày (số, hạn và một chỉ số chất lượng đi kèm): Đạt tối thiểu 90% độ phủ "đủ cả ba" cho toàn bộ bộ dữ liệu trọng yếu trước ngày 02/03/2027 (sau 90 ngày), đi kèm chỉ số chất lượng: tỷ lệ sai lệch mô tả/CDE so với schema và đơn vị thực tế dưới 5% qua kiểm tra mẫu hàng tháng (20 bảng/tháng) và 0% bảng đã tính độ phủ còn nhãn `[AI, chưa duyệt]`
+- Quy tắc mô tả do AI viết: Mô tả do AI tạo bắt buộc mở đầu bằng `[AI, chưa duyệt]` và không được tính vào độ phủ cho tới khi steward miền dữ liệu đọc, đối chiếu thực tế (schema, điều kiện lọc, đơn vị đo), sửa và tự xóa tiền tố; AI không được chọn Owner, Steward, Dữ liệu cá nhân hay CDE; cấm đưa giá trị dữ liệu cá nhân thật (họ tên, SĐT, tài khoản) vào prompt
+- Luồng duyệt thuật ngữ (ai đề xuất, ai duyệt, trạng thái nào): Thành viên nghiệp vụ hoặc kỹ thuật đề xuất → Steward miền dữ liệu rà đủ 3 thành phần (sự kiện, khoảng thời gian, hệ thống nguồn) và ngoại lệ → Người duyệt ký ban hành (dùng trong 1 khối do Giám đốc/Trưởng khối duyệt; dùng chung nhiều khối hoặc báo cáo quản lý do Chủ tịch Hội đồng dữ liệu ký thay mặt hội đồng) → Trạng thái: `Nháp` → `Chờ duyệt` → `Đã duyệt` (ghi phiên bản và ngày hiệu lực) → `Ngừng dùng`
+- Nhịp rà lại catalog và glossary: Rà định kỳ 1 lần/quý (tuần đầu tiên mỗi quý, hoàn tất trong 5 ngày làm việc); rà ngoài lịch trong vòng 48 giờ khi có sự kiện kích hoạt: thay đổi schema/cột, đối tác đổi định dạng hoặc đơn vị dữ liệu, thêm nguồn dữ liệu mới, hoặc xảy ra sai lệch số liệu trên dashboard
+- Chỉ số này có thể bị "làm đẹp" thế nào, và nhóm chặn bằng cách nào: Có thể bị làm đẹp bằng cách dùng AI sinh hàng loạt mô tả rồi xóa nhanh tiền tố `[AI, chưa duyệt]` không kiểm chứng, viết mô tả rỗng nghĩa hoặc gán đại Owner là IT/DE để đẩy độ phủ lên 100%. Nhóm chặn bằng 2 lớp: (1) kiểm tra tự động `labkit` từ chối mô tả còn `[AI, chưa duyệt]`, cấm Owner là IT/DE/phòng ban/hội đồng và cấm Owner trùng Custodian; (2) kiểm toán chéo hàng tháng chọn ngẫu nhiên 10% bảng mới duyệt để steward khối khác đối chiếu với SQL/schema thật, nếu phát hiện sai đơn vị hoặc mô tả lặp tên bảng thì trả về trạng thái chưa duyệt
 
 ## Lineage và chất lượng dữ liệu
 
-Điền ở Ngày 4 (chép từ fork Ngày 4).
-
-> Thay dòng "Điền ở Ngày 4." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Owner chương trình chất lượng dữ liệu (chức danh): <một chức danh, không phải đơn vị hay Data Engineering>
-> - CDE trọng yếu và số quy tắc của mỗi CDE: <từ capstone/chat-luong/quy-tac-cde.md>
-> - Mức sự cố 1/2/3 và SLA khoanh vùng: <từ capstone/chat-luong/sla.csv>
-> - Quy tắc nào chặn pipeline, quy tắc nào chỉ cảnh báo, và vì sao: <...>
-> - Lineage cột và thay đổi nguồn nguy hiểm nhất: <link capstone/chat-luong/lineage-cot.md>
-> - Hợp đồng với bên cung cấp: số ngày báo trước khi đổi kiểu hoặc đơn vị: <...>
-> - Chi phí một lỗi theo quy tắc 1-10-100 (phòng ngừa, sửa, để lọt): <một ví dụ của CaseCo>
-> - Kết quả do trợ lý AI nháp được duyệt thế nào (skill caseco-dq-rule, caseco-dq-incident): <...>
-> - Nhịp rà quy tắc và ngưỡng: <...>
+- Owner chương trình chất lượng dữ liệu (chức danh): Chủ tịch Hội đồng Dữ liệu (cùng Owner từng CDE: Giám đốc Vận hành, Giám đốc Tài chính, Giám đốc Marketing)
+- CDE trọng yếu và số quy tắc của mỗi CDE: `chuyen_di.gia_cuoc_vnd` (3 quy tắc: DQ-R01, DQ-R02, DQ-R12), `chuyen_di.trang_thai` (2 quy tắc: DQ-R03, DQ-R04), `chuyen_di.tai_xe_id` (2 quy tắc: DQ-R05, DQ-R06), `thanh_toan.don_vi` (1 quy tắc: DQ-R07), `chuyen_di.kenh` (1 quy tắc: DQ-R08), `chuyen_di.chuyen_id` (1 quy tắc: DQ-R09), `chuyen_di.ghi_nhan_luc` (1 quy tắc: DQ-R10), `thanh_toan.so_tien` (1 quy tắc: DQ-R11) — tổng 12 quy tắc trong `capstone/chat-luong/quy-tac-cde.md` (fork Ngày 4).
+- Mức sự cố 1/2/3 và SLA khoanh vùng: Mức 1 (2 giờ), Mức 2 (8 giờ), Mức 3 (24 giờ) theo `capstone/chat-luong/sla.csv` (fork Ngày 4).
+- Quy tắc nào chặn pipeline, quy tắc nào chỉ cảnh báo, và vì sao: Chặn pipeline với lỗi làm sai lệch trực tiếp báo cáo tài chính hoặc đếm trùng doanh thu (DQ-R02 giá âm, DQ-R06 thiếu tài xế, DQ-R07 sai đơn vị `nghin_VND`, DQ-R09 trùng `chuyen_id`); cách ly với lỗi cần đối soát (DQ-R01, DQ-R04, DQ-R11); cảnh báo với lỗi chuẩn hóa hoặc trễ SLA không làm sập ngay bảng tổng hợp (DQ-R03, DQ-R05, DQ-R08, DQ-R10, DQ-R12).
+- Lineage cột và thay đổi nguồn nguy hiểm nhất: Xem `capstone/chat-luong/lineage-cot.md` (fork Ngày 4); thay đổi nguy hiểm nhất là nguồn đổi đơn vị `thanh_toan.so_tien` sang `nghin_VND` hoặc đổi chuỗi `trang_thai` thành `'hoan thanh'` vì pipeline cộng thẳng hoặc lọc cứng bằng chuỗi.
+- Hợp đồng với bên cung cấp: số ngày báo trước khi đổi kiểu hoặc đơn vị: 14 ngày theo `capstone/chat-luong/hop-dong-chat-luong.md` (fork Ngày 4).
+- Chi phí một lỗi theo quy tắc 1-10-100 (phòng ngừa, sửa, để lọt): Với lỗi đơn vị `nghin_VND`, chi phí phòng ngừa ở cổng API là 1 (kiểm tra schema/đơn vị lúc nhập), sửa ở staging/kho là 10 (chạy lại pipeline và đối soát 17 giao dịch), để lọt lên dashboard Tài chính và chia thưởng sai là 100 (sai báo cáo doanh thu tuần và mất uy tín với đối tác/tài xế).
+- Kết quả do trợ lý AI nháp được duyệt thế nào (skill `caseco-dq-rule`, `caseco-dq-incident`): AI chỉ nháp thẻ quy tắc, câu SQL và chuỗi 5 Whys kèm nhãn "đề xuất"; người làm dữ liệu và Owner nghiệp vụ kiểm tra lại ngưỡng số, Owner trong `owners.md` và dữ kiện thực tế trước khi lưu.
+- Nhịp rà quy tắc và ngưỡng: Rà soát định kỳ hằng tháng hoặc ngay sau mỗi sự cố mức 1.
 
 ## Phân loại, truy cập và vòng đời
 
-Điền ở Ngày 5.
-
-> Thay dòng "Điền ở Ngày 5." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Bốn lớp dữ liệu của CaseCo và quy tắc xử lý tối thiểu của mỗi lớp (lưu, truyền, chia sẻ, dán vào công cụ AI): <...>
-> - Cách lớp nội bộ khớp với phân loại pháp lý (dữ liệu cá nhân cơ bản, nhạy cảm; dữ liệu quan trọng, cốt lõi): <...>
-> - Ai duyệt phân loại một trường mới, và trong bao lâu: <...>
-> - Mô hình truy cập (RBAC, ABAC hay kết hợp) và một ví dụ điều kiện ABAC: <link ngay-05/ma-tran-truy-cap.csv>
-> - Ai duyệt cấp quyền vào dữ liệu Hạn chế, và nhịp rà quyền: <...>
-> - Kỹ thuật bảo vệ cho từng lớp khi lưu, khi hiển thị, khi đưa sang phân tích: <...>
-> - Khóa token và khóa mã hóa do ai giữ, ở đâu: <...>
-> - Lịch lưu giữ, người ký lệnh xóa, cách lưu bằng chứng xóa, và ai được đặt hoặc gỡ lệnh giữ pháp lý: <link ngay-05/lich-luu-giu.csv>
-> - Một câu hỏi về căn cứ pháp lý đã gửi Pháp chế và đang chờ trả lời: <...>
+- Bốn lớp dữ liệu của CaseCo và quy tắc xử lý tối thiểu của mỗi lớp (lưu, truyền, chia sẻ, dán vào công cụ AI):
+  1. `CONG_KHAI`: Lưu không cần mã hóa riêng, truyền qua HTTPS, chia sẻ tự do theo công bố, được phép dán vào công cụ AI công cộng.
+  2. `NOI_BO`: Lưu trên hạ tầng nội bộ có kiểm soát đăng nhập, truyền nội bộ qua TLS, không chia sẻ ra ngoài công ty khi chưa duyệt, chỉ dán vào AI doanh nghiệp đã ký bảo mật.
+  3. `MAT`: Bắt buộc mã hóa khi lưu và khi truyền, chỉ chia sẻ theo đúng mục đích đã duyệt (hoặc bản đã che/token), tuyệt đối không dán bản thô vào công cụ AI công cộng.
+  4. `HAN_CHE`: Mã hóa mức cao, tách kho/quyền truy cập nghiêm ngặt (chỉ xem khi có ticket hoặc tổng hợp), cấm xuất thô và cấm dán vào bất kỳ công cụ AI bên ngoài nào.
+- Cách lớp nội bộ khớp với phân loại pháp lý (dữ liệu cá nhân cơ bản, nhạy cảm; dữ liệu quan trọng, cốt lõi): Đối chiếu theo Nghị định 356/2025/NĐ-CP: dữ liệu cá nhân cơ bản (họ tên, SĐT, email, biển số xe...) thường xếp lớp `MAT` hoặc `NOI_BO` (riêng `so_cccd`, `noi_dung_chat` nâng lên `HAN_CHE` theo mức tác hại); dữ liệu cá nhân nhạy cảm (ảnh CCCD, khuôn mặt sinh trắc học, số tài khoản ngân hàng, sức khỏe, vị trí/lịch sử chuyến) xếp vào lớp `HAN_CHE`; dữ liệu không có định danh cá nhân (bảng giá công bố, báo cáo doanh thu tổng hợp) xếp `CONG_KHAI` hoặc `NOI_BO`.
+- Ai duyệt phân loại một trường mới, và trong bao lâu: Owner nghiệp vụ của bảng/miền dữ liệu đề xuất, DPO thẩm định mức độ dữ liệu cá nhân và Chủ tịch Hội đồng dữ liệu ký duyệt khi có tranh chấp hoặc nâng lên `HAN_CHE`, hoàn tất trong vòng 3 ngày làm việc trước khi đưa trường mới vào production.
+- Mô hình truy cập (RBAC, ABAC hay kết hợp) và một ví dụ điều kiện ABAC: Kết hợp **RBAC + ABAC** theo `ngay-05/ma-tran-truy-cap.csv` ở fork Ngày 5 (RBAC quy định quyền theo 4 vai trò `tong_dai_vien`, `nha_khoa_hoc_du_lieu`, `marketing`, `van_hanh_tai_xe`; ABAC gắn thêm điều kiện ngữ cảnh `co_ticket` và `trong_ca`, ví dụ tổng đài viên chỉ được xem dữ liệu `MAT`/`HAN_CHE` ở dạng đã che khi đồng thời thỏa `co_ticket` và `trong_ca`).
+- Ai duyệt cấp quyền vào dữ liệu Hạn chế, và nhịp rà quyền: Owner nghiệp vụ của tập dữ liệu phê duyệt cùng xác nhận mục đích của DPO; Data Engineering (Custodian) thực thi cấp quyền. Rà soát lại toàn bộ danh sách quyền dữ liệu `MAT` và `HAN_CHE` định kỳ 1 lần/quý (và thu hồi ngay trong ngày khi nhân sự đổi vai trò hoặc nghỉ việc).
+- Kỹ thuật bảo vệ cho từng lớp khi lưu, khi hiển thị, khi đưa sang phân tích: `CONG_KHAI` giữ nguyên; `NOI_BO` kiểm soát xác thực; `MAT` mã hóa khi lưu, che (`CHE`) trên giao diện vận hành/tổng đài và dùng `TOKEN` khi đưa sang phân tích nối bảng; `HAN_CHE` mã hóa tách khóa khi lưu, che hoặc chỉ mở theo `co_ticket` khi xử lý nghiệp vụ, và chỉ dùng `TONG_HOP` (hoặc ẩn danh hóa) khi huấn luyện mô hình.
+- Khóa token và khóa mã hóa do ai giữ, ở đâu: Do Custodian độc lập với người nhận dữ liệu (Kỹ sư Dữ liệu / Quản trị hệ thống bảo mật) nắm giữ trong trình quản lý bí mật / biến môi trường (`CASECO_KHOA_TOKEN`), tuyệt đối không lưu trong mã nguồn hay commit lên repo Git.
+- Lịch lưu giữ, người ký lệnh xóa, cách lưu bằng chứng xóa, và ai được đặt hoặc gỡ lệnh giữ pháp lý: Thực hiện theo `ngay-05/lich-luu-giu.csv` ở fork Ngày 5; Owner nghiệp vụ của tập dữ liệu ký lệnh xóa sau khi hết thời hạn (riêng Custodian chỉ thực thi lệnh xóa), lưu biên bản/nhật ký xóa (mã tập dữ liệu, thời điểm, số dòng, người ký) tối thiểu 5 năm để kiểm toán; chỉ DPO hoặc Trưởng bộ phận Pháp chế được quyền đặt hoặc gỡ lệnh giữ pháp lý (`giu_phap_ly.csv`).
+- Câu hỏi cho Pháp chế ghi trong bản Ngày 5: Tọa độ điểm đón (`chuyen_di.diem_don_vi_do_kinh_do`) và lịch sử chuyến đi có bắt buộc xếp vào dữ liệu vị trí cá nhân nhạy cảm theo Điều 4 Nghị định 356/2025/NĐ-CP không, và bản dữ liệu chat đã che nhưng còn `token` SĐT có được xem là dữ liệu đã ẩn danh hay vẫn là giả danh hóa?
 
 ## Bảo vệ dữ liệu cá nhân
 
-Điền ở Ngày 6.
+Kế thừa nội dung Ngày 6 của Đạo/nhóm DTK, là cùng thành viên trong TEAM Ngày 6 và Ngày 10. Nguồn là [Charter Ngày 6](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/capstone/van-hanh/charter-v0.md) và các bảng/DPIA tại repo [Ngày 6](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw). Các kết luận còn là dự thảo, chưa phải bằng chứng biện pháp đã triển khai.
 
-> Thay dòng "Điền ở Ngày 6." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Cơ sở pháp lý cho ba hoạt động xử lý chính của CaseCo, theo Luật 91/2025 (Điều 9 hoặc Điều 19): <...>
-> - Cách xin, lưu bằng chứng và cho rút lại sự đồng ý (theo từng mục đích, không mặc định): <...>
-> - Quy trình yêu cầu của chủ thể: kênh nhận, cách xác minh, owner chịu hạn, thời hạn theo Nghị định 356 Điều 5: <link ngay-06/ban-do-muc-dich.csv>
-> - Danh sách các chặng chuyển dữ liệu ra nước ngoài và tình trạng hồ sơ đánh giá: <...>
-> - DPIA đã làm, kết luận, rủi ro còn lại và người ký: <link ngay-06/dpia.md>
-> - Kỹ thuật tăng cường quyền riêng tư cho dữ liệu chia sẻ, công bố (k, l, ngưỡng gộp tối thiểu): <link ngay-06/khai-quat.json>
-> - Nhân sự bảo vệ dữ liệu cá nhân và người nhận báo cáo vi phạm: <...>
+- **Căn cứ theo mục đích.** Ghép xe và tính cước dùng dữ liệu cần thiết để thực hiện thỏa thuận; SMS tiếp thị cần đồng ý riêng; SOS có thể chia sẻ vị trí chuyến hiện tại trong tình huống khẩn cấp để bảo vệ tính mạng, sức khỏe. Đối chiếu [bảng cơ sở pháp lý Ngày 6](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/ngay-06/co-so-phap-ly.csv); các mục đích liên quan tài xế phải được Pháp chế xác nhận riêng.
+- **Sự đồng ý.** Với mục đích cần đồng ý, thông báo loại dữ liệu, mục đích, bên nhận và cách rút; xin xác nhận riêng, không bật sẵn, lưu phiên bản thông báo/thời điểm/trạng thái và đồng bộ yêu cầu rút đến bên nhận. Không dùng đồng ý bắt buộc để biện minh cho FaceCheck khi tài xế mất quyền nhận chuyến nếu từ chối. Tham chiếu [bảng đồng ý Ngày 6](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/ngay-06/dong-y.csv).
+- **Quyền của chủ thể.** Nhận qua ứng dụng hoặc kênh hỗ trợ, kể cả ngoài app khi tài xế bị khóa; xác minh tối thiểu, cấp mã yêu cầu và truy vết bản sao. Owner chịu trách nhiệm, Custodian thực thi, đầu mối bảo vệ dữ liệu điều phối. Các thời hạn và luồng trong [bản đồ mục đích Ngày 6](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/ngay-06/ban-do-muc-dich.csv) là quy trình bài lab, cần đối chiếu Pháp chế trước khi tuyên bố là quy trình đã vận hành.
+- **Chuyển dữ liệu.** DPIA ghi nhận FaceCheck và bản sao lưu ở Singapore; SDK phân tích cũng truyền dữ liệu nhưng vị trí lưu chưa rõ. Tắt thu danh bạ/danh sách ứng dụng và xác minh chặng SDK; hồ sơ chuyển nước ngoài chưa được chứng minh là đã nộp. Chi tiết ở [DPIA Ngày 6](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/ngay-06/dpia.md) và [tóm tắt luồng](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/ket-qua/dpia-tom-tat.md).
+- **DPIA cho A08 và A11.** DPIA Ngày 6 chốt `DUNG` cho bản thiết kế v0.9: rủi ro còn lại cao nhất 9/9; P3 (thưởng/kỷ luật), P4 (dùng ảnh huấn luyện) và P5 (nhà cung cấp tái sử dụng ảnh) không có cơ sở theo đánh giá của nhóm. Các biện pháp như giới hạn GPS, dừng thu SDK thừa, xác thực thay thế và sửa hợp đồng vẫn là điều kiện đề xuất, chưa được kiểm chứng hoặc phê duyệt triển khai. Xem [DPIA gốc và người ký dự kiến](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/ngay-06/dpia.md); không áp kết luận này trực tiếp cho DriverFast.
+- **Giảm nhận dạng.** Bài 12 dòng đạt k = 3, l = 1 sau khi khái quát tuổi; chưa đủ để kết luận an toàn cho công bố. Xem [cấu hình khái quát](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/ngay-06/khai-quat.json).
+- **Xử lý vi phạm.** Charter Ngày 6 đề xuất đầu mối bảo vệ dữ liệu phối hợp Owner và bộ phận kỹ thuật; thông báo và hồ sơ vi phạm phải theo quy trình được duyệt. DPIA ghi các đề xuất về thời hạn báo sự cố, nhưng đây không phải bằng chứng CaseCo đã bổ nhiệm DPO hoặc triển khai quy trình. Xem [nhật ký Lab 6](https://github.com/NguyenQuangDao/K5-L3-Track5-DAY06-DTK-PrivacyLaw/blob/main/ngay-06/lab-6.md).
 
 ## Quản trị AI
 
-Điền ở Ngày 7.
+- Số hệ thống AI trong danh mục, số hệ thống tác động cao, hệ thống ưu tiên quản trị trước và vì sao: Danh mục hiện có 11 hệ thống AI (7 hệ thống chính thức và 4 công cụ shadow AI; 4 quy tắc cố định không phải AI), trong đó 8 hệ thống có mức tác động nội bộ CAO (`A05`, `A08`, `A10`, `A11` và 4 shadow AI `A12`–`A15`). Nhóm ưu tiên quản trị trước các hạng mục điểm rủi ro cao nhất trong sổ rủi ro: Shadow AI `A12` (25 điểm, `R08` — nguy cơ lộ mã nội bộ và chuỗi kết nối CSDL chưa rõ môi trường), `A10` DriverFast (`20` điểm, `R01` — thiên lệch nhãn lịch sử theo vùng/tuổi) và Shadow AI `A13` (`20` điểm, `R09` — nguy cơ rò rỉ PII khách hàng), tiếp theo là hai Shadow AI `A14` (`16` điểm, `R10`) và `A15` (`16` điểm, `R11`) cùng `A08` SafeScore (`16` điểm, `R05` — P3 thưởng/kỷ luật bị yêu cầu dừng trong dự thảo DPIA Ngày 6 chờ duyệt) và `A11` FaceCheck (`15` điểm, `R04` — thiết kế gốc khóa sau 2 lần không khớp, dự thảo DPIA Ngày 6 chờ duyệt đề xuất xác thực thay thế và dừng P4). Các hệ thống `A05`, `A08`, `A10`, `A11` và `A12`–`A15` đều mới xếp sơ bộ `THAP` theo Luật 134/2025 và NĐ 142/2026 theo phạm vi và giả định bài Lab. Xem [danh-muc-ai.csv](../khung-ai/danh-muc-ai.csv) và [risk-register.csv](https://github.com/uscalurn/K5-L3-Track5-Day07-DK-AIGovernance/blob/ce3d01f7fa69144d9c0665e15cf4f10706037940/ngay-07/risk-register.csv).
+- Kiểm soát của quản trị dữ liệu (Ngày 3–6) được dùng lại ở giai đoạn nào của vòng đời AI: K1, K2 tại DU_LIEU và XAY_DUNG; K3 tại DU_LIEU; K4 tại DU_LIEU và TRIEN_KHAI; K5, K8 tại DU_LIEU và THU_HOI; K6 tại DINH_HINH và DU_LIEU; K7 tại DINH_HINH và TRIEN_KHAI. K4 yêu cầu cấp quyền theo mục đích và lớp dữ liệu; K8 truy vết cả phiên bản mô hình liên quan khi có yêu cầu hợp lệ. Xem [vong-doi.csv](https://github.com/uscalurn/K5-L3-Track5-Day07-DK-AIGovernance/blob/ce3d01f7fa69144d9c0665e15cf4f10706037940/ngay-07/vong-doi.csv).
+- Kiểm soát mới riêng cho AI và giai đoạn của nó (ví dụ kiểm định trước phát hành, giám sát trôi dạt): M1 kiểm định độc lập độ chính xác và công bằng trước phát hành tại KIEM_DINH. M2 giám sát trôi dạt, hiệu năng, chênh lệch giữa các nhóm và khiếu nại hằng tuần tại GIAM_SAT. Owner có quyền tạm dừng và yêu cầu kiểm định lại khi vượt ngưỡng; cần bằng chứng thực thi kiểm soát.
+- Quy tắc bắt buộc datasheet trước khi một tập dữ liệu được dùng để huấn luyện, và ai duyệt datasheet: Datasheet đủ 7 mục, đối soát nguồn và phản đối, xác định vai trò thuộc tính, rà nhãn và biến đại diện, có bằng chứng tiền xử lý và kiểm soát truy cập. Owner nghiệp vụ phê duyệt riêng quyền truy cập và huấn luyện với tham vấn Steward/DPO; Data Engineering thực thi. DriverFast chỉ được xem xét huấn luyện khi đạt Y5–Y6; kết luận DUNG_CO_DIEU_KIEN không thay thế phê duyệt huấn luyện hoặc triển khai. Xem [datasheet.md](https://github.com/uscalurn/K5-L3-Track5-Day07-DK-AIGovernance/blob/ce3d01f7fa69144d9c0665e15cf4f10706037940/ngay-07/datasheet.md).
+- Thuộc tính nhạy cảm được giữ riêng để kiểm định thay vì đưa vào mô hình: Đề xuất cấu hình thuộc tính v0 giữ riêng 3 thuộc tính được bảo vệ (`gioi_tinh`, `tuoi`, `hon_nhan` theo Bộ luật Lao động 2019, khoản 8 Điều 3) cùng `khu_vuc` (tỷ số duyệt trong mẫu 977 hồ sơ `S1B_APP` là 0,66 < 0,80; đây là chênh lệch quan sát trong mẫu, chưa đủ kết luận nhân quả) ở nhóm `KIEM_DINH` để kiểm định công bằng trước phát hành và ở Ngày 10, không đưa vào mô hình; đồng thời đề xuất loại `ho_ten` (Cramér's V tên đệm với giới tính trong mẫu = 1,00), `thiet_bi` (V với nhóm tuổi trong mẫu = 0,33) và tạm bỏ `nam_kinh_nghiem` (thiếu 25% ở nữ so với 3% ở nam, V = 0,30 trong mẫu) ở v0. Xem [quyet-dinh-thuoc-tinh.csv](https://github.com/uscalurn/K5-L3-Track5-Day07-DK-AIGovernance/blob/ce3d01f7fa69144d9c0665e15cf4f10706037940/ngay-07/quyet-dinh-thuoc-tinh.csv).
+- Bốn yêu cầu kiểm được rút từ nguyên tắc AI của OECD (chỉ số, ngưỡng, owner, nhịp kiểm): Y1 (Quyền con người — công bằng): tỷ số tỷ lệ duyệt giữa các nhóm giới, tuổi, khu vực >= 0,80 (thiếu `KIEM_DINH` hoặc mẫu số = 0 thì không đạt), kiểm `MOI_PHIEN_BAN` và chặn phát hành nếu trượt; Y2 (Minh bạch): 100% thông báo từ chối nêu >= 2 lý do chính và kênh khiếu nại gửi trong <= 24 giờ, kiểm `HANG_THANG`; Y3 (An toàn): độ giảm F1-score <= 5 điểm phần trăm và PSI < 0,20 cho mọi cột `DAC_TRUNG` (vượt ngưỡng thì tạm dừng khuyến nghị, chuyển duyệt thủ công), kiểm `HANG_TUAN`; Y4 (Trách nhiệm): 100% khiếu nại được nhân viên có thẩm quyền rà soát trong <= 5 ngày làm việc (0 hồ sơ quá hạn), kiểm `HANG_THANG` (Owner cả 4 yêu cầu: Trưởng phòng Tuyển dụng tài xế). Xem [yeu-cau-kiem-duoc.csv](https://github.com/uscalurn/K5-L3-Track5-Day07-DK-AIGovernance/blob/ce3d01f7fa69144d9c0665e15cf4f10706037940/ngay-07/yeu-cau-kiem-duoc.csv).
 
-> Thay dòng "Điền ở Ngày 7." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Số hệ thống AI trong danh mục, số hệ thống tác động cao, hệ thống ưu tiên quản trị trước và vì sao: <link capstone/khung-ai/danh-muc-ai.csv>
-> - Kiểm soát của quản trị dữ liệu (Ngày 3–6) được dùng lại ở giai đoạn nào của vòng đời AI: <link ngay-07/vong-doi.csv>
-> - Kiểm soát mới riêng cho AI và giai đoạn của nó (ví dụ kiểm định trước phát hành, giám sát trôi dạt): <...>
-> - Quy tắc bắt buộc datasheet trước khi một tập dữ liệu được dùng để huấn luyện, và ai duyệt datasheet: <link ngay-07/datasheet.md>
-> - Thuộc tính nhạy cảm được giữ riêng để kiểm định thay vì đưa vào mô hình: <link ngay-07/quyet-dinh-thuoc-tinh.csv>
-> - Bốn yêu cầu kiểm được rút từ nguyên tắc AI của OECD (chỉ số, ngưỡng, owner, nhịp kiểm): <link ngay-07/yeu-cau-kiem-duoc.csv>
+### Điều kiện phê duyệt và giám sát
+
+Ngày 08/12/2026, `uscalurn` xác nhận phần tích hợp Charter Ngày 2–7 và các mức luật sơ bộ theo kịch bản của bài Lab. Khi xem xét triển khai thật, Owner xác minh chức năng, kênh công bố, khả năng can thiệp và căn cứ phân loại. Owner ghi sự cố, tạm dừng khi vượt ngưỡng và trình rủi ro còn lại cho Hội đồng dữ liệu. DPO tham gia khi sự cố liên quan dữ liệu cá nhân.
+
+Với DriverFast, khóa truy vết và tập kiểm định được cấp quyền riêng. Owner chỉ duyệt huấn luyện thử sau khi datasheet và Y5–Y6 được nhóm rà và đạt kiểm tra. Nếu dữ liệu thuộc `HAN_CHE`, áp dụng quy tắc tổng hợp hoặc ẩn danh hóa của Ngày 5. Phát hành cần bằng chứng kiểm định độc lập, tiêu chí Y1–Y4 và phê duyệt riêng. Nếu được phép dùng trong tuyển dụng, người có thẩm quyền xem lại và quyết định cuối. Hồ sơ ngoài phạm vi duyệt chuyển về quy trình thủ công.
 
 ## Tuân thủ pháp luật về AI
 
-Điền ở Ngày 8.
+Bảng xếp loại đầy đủ: [capstone/khung-ai/xep-loai-rui-ro.csv](../khung-ai/xep-loai-rui-ro.csv), tính trên danh mục Ngày 7 của nhóm ([danh-muc-ai.csv](../khung-ai/danh-muc-ai.csv), 11 hệ thống AI, gồm 4 shadow AI A12–A15). Phân tích hai ca biên: [ngay-08/tranh-luan.md](../../ngay-08/tranh-luan.md).
 
-> Thay dòng "Điền ở Ngày 8." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Thị trường CaseCo hoạt động và luật về AI áp dụng ở mỗi nơi (Luật 134/2025; EU AI Act nếu có hệ thống dùng ở EU): <...>
-> - Số hệ thống rủi ro cao theo từng luật, và hệ thống nào hai luật xếp khác nhau: <link capstone/khung-ai/xep-loai-rui-ro.csv>
-> - Ai trong CaseCo tự phân loại hệ thống trước khi đưa vào sử dụng, và ai ký hồ sơ phân loại: <...>
-> - Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành (ví dụ trước 2/12/2027 cho hệ thống thuộc Phụ lục III): <...>
-> - Khung quản lý dùng để tổ chức việc tuân thủ (NIST AI RMF, ISO/IEC 42001) và lý do chọn: <...>
+- **Thị trường và luật áp dụng:** CaseCo đang hoạt động ở Việt Nam, nên Luật Trí tuệ nhân tạo 134/2025/QH15 (cùng Nghị định 142/2026 và Quyết định 33/2026) áp dụng cho cả 11 hệ thống. CaseCo chuẩn bị mở dịch vụ ở Ba Lan và đã bán DriverFast cho một hãng taxi ở Berlin, nên EU AI Act áp dụng cho hệ thống có đầu ra dùng ở EU. Phạm vi EU đã được thẻ tình huống xác nhận cho DriverFast, SafeScore, phát hiện gian lận, chatbot và FaceCheck. Với ETA và gợi ý điểm đến, phạm vi EU mới là giả định (app Ba Lan có tính năng này). Bốn shadow AI được giả định chỉ dùng nội bộ ở Việt Nam nên `NGOAI_PHAM_VI`; nếu nhân viên ở Ba Lan dùng thì chuyển sang `TOI_THIEU`.
+- **Số hệ thống theo mức:** theo EU AI Act, `CAO` **3** (A05 phát hiện gian lận, A08 SafeScore, A10 DriverFast, cùng thuộc Phụ lục III điểm 4), `MINH_BACH` 1 (A06), `TOI_THIEU` 3 (A01, A03, A11), `NGOAI_PHAM_VI` 4 (A12–A15). Theo Luật 134/2025, `CAO` **0** vì không hệ thống nào trong danh mục thuộc QĐ 33/2026, `TRUNG_BINH` 1 (A06), `THAP` 10. Ba hệ thống rủi ro cao ở EU là chỗ hai luật lệch nhau. A05 và A08 còn phụ thuộc câu hỏi gửi Pháp chế về quan hệ liên quan đến công việc theo điểm 4(b). A05 có hai mô tả chưa xác minh là cùng phiên bản (thẻ U06 tự động khóa và giữ tiền; danh mục Ngày 7 ghi `HO_TRO`), nhóm xếp theo mô tả U06 cho tới khi có bằng chứng.
+- **Nghĩa vụ theo hệ thống:** 3 hệ thống mang nghĩa vụ rủi ro cao EU. Với A10, CaseCo là nhà cung cấp ngoài EU nên cần đại diện được ủy quyền (`EU-AR`, Điều 22); hãng taxi Berlin tự chịu nghĩa vụ bên triển khai. Với A05 và A08, CaseCo vừa xây vừa dùng nên nhận cả nghĩa vụ nhà cung cấp và bên triển khai (`EU-HO`, `EU-D-HO`, `EU-D-INFO`). A06 có nghĩa vụ minh bạch ở cả hai luật (`EU-T50-1`, `EU-T50-2`, `VN-MB`, `VN-PL`). 7 hệ thống còn lại chỉ có `VN-TC` (khuyến khích, không bắt buộc); với A11 và A12–A15, rủi ro chính là dữ liệu cá nhân và thông tin nội bộ, xử lý theo mục Bảo vệ dữ liệu cá nhân và sổ rủi ro Ngày 7 (R04, R08–R11).
+- **Phân loại và ký hồ sơ (đề xuất, chưa có quyết định bổ nhiệm hay chữ ký nào):** chủ sở hữu từng hệ thống (cột `owner_tuan_thu`) lập hồ sơ phân loại vì họ nắm mục đích sử dụng; Trưởng phòng Pháp chế thẩm định căn cứ pháp lý; Tổng giám đốc CaseCo ký duyệt hồ sơ trước khi hệ thống được đưa vào sử dụng. Người ký không phải người vận hành hệ thống, để chủ hệ thống không tự duyệt kết quả của mình.
+- **Ba nghĩa vụ ưu tiên** (hạn là mục tiêu nội bộ đề xuất, đều trước hạn luật):
+  1. Chatbot (A06): cho khách biết đang nói với AI (`EU-T50-1`, Điều 50(1)), làm rõ với nhà cung cấp mô hình việc đánh dấu văn bản tổng hợp (`EU-T50-2`, Điều 50(2)), kèm gắn nhãn và hồ sơ phân loại theo Luật 134/2025 (`VN-MB`, `VN-PL`). Hạn **2027-01**, trước ngày mở Ba Lan. Nghĩa vụ Điều 50 đã áp dụng từ 2/8/2026 nên không nên chờ.
+  2. Phát hiện gian lận (A05): xác minh phiên bản đang chạy, rồi bố trí người xem xét trước khi khóa tài khoản hay giữ tiền cuốc (`EU-HO`, Điều 14; `EU-D-HO`, Điều 26(2)) và thông báo cho tài xế (`EU-D-INFO`, Điều 26(11)). Hạn **2027-05**, hạn luật 2/12/2027. Đây là hệ thống tác động thẳng nhất tới thu nhập tài xế.
+  3. DriverFast (A10): kiểm tra dữ liệu huấn luyện và thiên lệch (`EU-DG`, Điều 10) và chỉ định đại diện được ủy quyền tại EU (`EU-AR`, Điều 22). Hạn **2027-06**, hạn luật 2/12/2027. Đã bán sang Berlin nên Pháp chế cần kiểm ngày đưa ra thị trường và Điều 111; nhóm không dựa vào chuyển tiếp để hoãn. Quy tắc loại hồ sơ trên 60 tuổi (A07) có nguy cơ vi phạm khoản 1 Điều 8 Bộ luật Lao động 2019 nếu tài xế được tuyển theo quan hệ lao động.
+
+  SafeScore (A08) có hạn 2027-09, sau ba mục trên vì chưa dùng ở Ba Lan. Shadow AI có hạn nội bộ 2027-01 (A12, A13) và 2027-02 (A14, A15) theo thứ tự điểm sổ rủi ro Ngày 7; đây là hạn đề xuất để Owner quyết định chuyển sang công cụ được duyệt hoặc dừng, không phải hạn luật. Không hệ thống nào trong danh mục thuộc QĐ 33/2026 nên các hạn chuyển tiếp 1/3/2027 và 1/9/2027 của Việt Nam không áp dụng.
+- **Khung quản lý:** dùng **NIST AI RMF** làm khung làm việc hằng ngày, **ISO/IEC 42001** để dành nếu khách như hãng taxi ở Berlin yêu cầu chứng nhận. Lý do: NIST AI RMF không cần chứng nhận và chia việc thẳng theo bốn chức năng, khớp với việc nhóm đang làm: Govern (chủ sở hữu và người ký phân loại), Map (mục đích sử dụng, ai bị ảnh hưởng, như phân tích U02 và U06), Measure (kiểm tra thiên lệch của DriverFast), Manage (cơ chế con người can thiệp và xử lý sự cố). ISO/IEC 42001 là chuẩn hệ thống quản lý có thể được đánh giá và cấp chứng nhận, tốn công hơn, nên chỉ nên làm khi có khách hàng đòi bằng chứng.
 
 ## Bộ máy quản trị AI
 
-Điền ở Ngày 9.
-
-> Thay dòng "Điền ở Ngày 9." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ủy ban Quản trị AI: ai chủ trì, thành viên, nhịp họp, và cách nối với Hội đồng quản trị dữ liệu (Ngày 2): <...>
-> - Ba tuyến cho AI: ai ở tuyến 1, 2, 3, và người kiểm định báo cáo cho ai: <link ngay-09/ba-tuyen.csv>
-> - Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: <link capstone/khung-ai/chinh-sach-ai.md>
-> - Sổ đăng ký AI: số hệ thống theo từng cấp nội bộ, ai giữ sổ, nhịp cập nhật: <link capstone/khung-ai/so-dang-ky-ai.csv>
-> - Quy trình tiếp nhận: cấp nào ai phê duyệt, cần bằng chứng gì: <...>
-> - Hệ thống sẽ làm đánh giá tác động trước Checkpoint 2, và phần nào dùng lại từ DPIA Ngày 6: <link capstone/khung-ai/danh-gia-tac-dong.md>
+- Hồ sơ nhóm Ngày 9 trong thư mục hiện có thuộc nhóm 3LonCoca, khác nhóm DK. Theo `TEAM.md` Ngày 9, Đạo làm một số mục độc lập, còn sổ đăng ký, chính sách và đánh giá tác động do thành viên khác phụ trách. Chưa nhập các quyết định/phê duyệt đó vào Charter DK khi chưa được Nhân xác nhận nguồn được phép dùng.
+- Các quy tắc phân cấp, thẩm quyền phê duyệt và bằng chứng tối thiểu của CaseCo được mô tả trong `du-lieu/quy-tac-phan-cap.md`; đây là quy tắc đề bài, không phải bằng chứng rằng Ủy ban DK đã họp hoặc phê duyệt hệ thống.
+- Cần Nhân xác nhận bản nhóm Ngày 9 hoặc chấp thuận dùng hồ sơ 3LonCoca trước khi điền cơ cấu Ủy ban, nhịp họp, ba tuyến, trạng thái đăng ký và quyết định tiếp nhận.
 
 ## Công bằng và minh bạch của mô hình
 
-Điền ở Ngày 10.
-
-> Thay dòng "Điền ở Ngày 10." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Chỉ số công bằng chính và ngưỡng cho hệ thống ra quyết định về người (tuyển dụng, thưởng, khóa tài khoản), và vì sao: <...>
-> - Thuộc tính được đo công bằng, và dữ liệu để đo được giữ ở đâu, ai được xem: <...>
-> - Ai chạy kiểm định công bằng, bao lâu một lần, kết quả gửi cho ai: <link ngay-10/kiem-dinh.md>
-> - Thư từ chối và kênh khiếu nại: ai viết, ai trả lời, trong bao lâu: <...>
-> - Model card: ai sở hữu, cập nhật khi nào: <link capstone/khung-ai/model-card.md>
+- Chỉ số chính của DriverFast là DI với ngưỡng DI >= 0.80 cho giới tính, nhóm tuổi và khu vực. Chọn ngưỡng để theo dõi chênh lệch tỷ lệ được duyệt; vẫn phải xem EO, EOdds và PP vì đạt DI không loại bỏ mọi bất bình đẳng.
+- Nhóm Kiểm định mô hình giữ riêng thuộc tính giới tính, tuổi và khu vực để audit, không đưa vào hai đặc trưng dự đoán của v2. Chỉ Nhóm Kiểm định, chủ nghiệp vụ và người nhận báo cáo được xem dữ liệu audit theo quyền đã duyệt.
+- Nhóm Kiểm định kiểm tra trước phát hành và khi đổi dữ liệu, nhãn, đặc trưng, ngưỡng hoặc mục đích; báo cáo cho Giám đốc Rủi ro và Ủy ban Quản trị AI tại [kiểm định DriverFast](../../ngay-10/kiem-dinh.md). Kết quả theo từng phiên bản và chỉ số giám sát cần được lưu cùng hồ sơ.
+- Thư từ chối cần nêu ít nhất hai lý do chính và gửi trong 24 giờ theo yêu cầu Y2. Ứng viên có thể yêu cầu sửa hồ sơ và khiếu nại; Nhân viên tuyển dụng xem xét, mục tiêu nội bộ là xử lý trong 5 ngày làm việc theo Y4. Đây là mục tiêu kiểm soát nội bộ, không tuyên bố là thời hạn pháp luật.
+- Chủ sở hữu nghiệp vụ là Trưởng phòng Tuyển dụng tài xế; chủ sở hữu model card duy trì [Model Card](../khung-ai/model-card.md) và cập nhật khi đổi mục đích, dữ liệu, nhãn, mô hình, ngưỡng hoặc có phát hiện kiểm định mới.
