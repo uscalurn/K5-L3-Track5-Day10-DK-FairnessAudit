@@ -105,9 +105,9 @@ Bảng xếp loại đầy đủ: [capstone/khung-ai/xep-loai-rui-ro.csv](../khu
 
 ## Bộ máy quản trị AI
 
-- Hồ sơ nhóm Ngày 9 trong thư mục hiện có thuộc nhóm 3LonCoca, khác nhóm DK. Theo `TEAM.md` Ngày 9, Đạo làm một số mục độc lập, còn sổ đăng ký, chính sách và đánh giá tác động do thành viên khác phụ trách. Chưa nhập các quyết định/phê duyệt đó vào Charter DK khi chưa được Nhân xác nhận nguồn được phép dùng.
+- Hồ sơ Ngày 9 trong thư mục hiện thuộc cùng nhóm DK; tên hiển thị của nhóm trong hồ sơ đó là `3LonCoca`, không phải tên nhóm khác. Theo `TEAM.md` Ngày 9, Đạo làm một số mục độc lập, còn sổ đăng ký, chính sách và đánh giá tác động do thành viên khác trong cùng nhóm phụ trách.
 - Các quy tắc phân cấp, thẩm quyền phê duyệt và bằng chứng tối thiểu của CaseCo được mô tả trong `du-lieu/quy-tac-phan-cap.md`; đây là quy tắc đề bài, không phải bằng chứng rằng Ủy ban DK đã họp hoặc phê duyệt hệ thống.
-- Cần Nhân xác nhận bản nhóm Ngày 9 hoặc chấp thuận dùng hồ sơ 3LonCoca trước khi điền cơ cấu Ủy ban, nhịp họp, ba tuyến, trạng thái đăng ký và quyết định tiếp nhận.
+- Các hồ sơ Ngày 9 của nhóm `3LonCoca/DK` được kế thừa làm bằng chứng bối cảnh; cơ cấu Uỷ ban, nhịp họp, ba tuyến và quyết định tiếp nhận cụ thể vẫn chỉ là đề xuất cho tới khi có phê duyệt thực của nhóm.
 
 ## Công bằng và minh bạch của mô hình
 
