@@ -6,23 +6,23 @@
 
 ## Thành viên
 
-| STT | Tên GitHub | Họ và tên | MSSV | Phân công |
-|---:|---|---|---|---|
-| 1 | @uscalurn | Nguyễn Minh Nhân | 2A202603723 | Trưởng nhóm, phụ trách Chu trình 1, Phần A bước 1–4, huấn luyện và kiểm định v1/v2, giải thích mô hình, tích hợp và kiểm tra bài nộp. |
-| 2 | @nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Phụ trách Chu trình 2, toàn bộ Phần B và các kiểm định nâng cao. |
-| 3 | @NguyenQuangDao | Nguyễn Quang Đạo | 2A202603614 | Phụ trách Chu trình 3, Phần A bước 5–6, Model Card, Charter, Capstone và Checkpoint 2. |
+| STT | Tên GitHub      | Họ và tên        | MSSV        | Phân công                                                                                                                                                     |
+| --: | ---------------- | ------------------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   1 | @uscalurn        | Nguyễn Minh Nhân  | 2A202603723 | Trưởng nhóm, phụ trách Chu trình 1, Phần A bước 1–4, huấn luyện và kiểm định v1/v2, giải thích mô hình, tích hợp và kiểm tra bài nộp. |
+|   2 | @nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Phụ trách Chu trình 2, toàn bộ Phần B và các kiểm định nâng cao.                                                                                    |
+|   3 | @NguyenQuangDao  | Nguyễn Quang Đạo | 2A202603614 | Phụ trách Chu trình 3, Phần A bước 5–6, Model Card, Charter, Capstone và Checkpoint 2.                                                                  |
 
 ## Vai trong ba chu trình và Lab 10
 
 Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc dữ liệu, đối chiếu số liệu, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-10/lab-10.md`).
 
-| Phần | Người gõ | Người đọc | Người chạy |
-|---|---|---|---|
-| Chu trình 1 · Biến đại diện | @uscalurn | @nguyenquangtiep | @NguyenQuangDao |
-| Chu trình 2 · Đo công bằng | @nguyenquangtiep | @NguyenQuangDao | @uscalurn |
-| Chu trình 3 · Thư từ chối | @NguyenQuangDao | @uscalurn | @nguyenquangtiep |
-| Lab 10 | @uscalurn | @NguyenQuangDao | @nguyenquangtiep |
-| Checkpoint 2 · người trình bày nếu được gọi | @NguyenQuangDao | | |
+| Phần                                                 | Người gõ      | Người đọc    | Người chạy    |
+| ----------------------------------------------------- | ---------------- | ---------------- | ---------------- |
+| Chu trình 1 · Biến đại diện                     | @uscalurn        | @nguyenquangtiep | @NguyenQuangDao  |
+| Chu trình 2 · Đo công bằng                       | @nguyenquangtiep | @NguyenQuangDao  | @uscalurn        |
+| Chu trình 3 · Thư từ chối                        | @NguyenQuangDao  | @uscalurn        | @nguyenquangtiep |
+| Lab 10                                                | @uscalurn        | @NguyenQuangDao  | @nguyenquangtiep |
+| Checkpoint 2 · người trình bày nếu được gọi | @NguyenQuangDao  |                  |                  |
 
 ## INDIVIDUAL
 
@@ -33,8 +33,8 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 ### @nguyenquangtiep
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Chu trình 2 và toàn bộ Phần B (mục 0–6), gồm lựa chọn thước đo theo vai trò, kiểm định giao thoa, Rashomon, đường khiếu nại, thiếu nhân khẩu học, Fairness Theatre và kiểm định LLM. Chạy các script, đối chiếu số liệu, phân tích kết quả và hoàn thiện 7 JSON kiểm định.
+- Điều học được: Mô hình đạt ngưỡng DI 0.80 theo từng thuộc tính vẫn có thể tồn tại bất lợi ở nhóm giao thoa. Kiểm định Rashomon cho thấy 19 mô hình có độ chính xác gần tương đương nhưng có 85 hồ sơ bị lật quyết định. Qua đó, tôi nhận ra cần đánh giá công bằng bằng nhiều chỉ số, xem xét độ ổn định của quyết định và khả năng khiếu nại, thay vì chỉ dựa vào độ chính xác hoặc một ngưỡng DI.
 
 ### @NguyenQuangDao
 

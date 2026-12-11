@@ -1,0 +1,158 @@
+{
+ "cot": [
+  "diem_bai_test",
+  "so_vi_pham"
+ ],
+ "epsilon": 0.01,
+ "so": 20,
+ "tot_nhat": 0.697,
+ "mo_hinh": [
+  {
+   "hat": 1,
+   "do_chinh_xac": 0.694,
+   "di_khu_vuc": 0.9671,
+   "di_gioi_tinh": 0.9802
+  },
+  {
+   "hat": 2,
+   "do_chinh_xac": 0.697,
+   "di_khu_vuc": 0.9685,
+   "di_gioi_tinh": 0.9648
+  },
+  {
+   "hat": 3,
+   "do_chinh_xac": 0.697,
+   "di_khu_vuc": 0.9685,
+   "di_gioi_tinh": 0.9648
+  },
+  {
+   "hat": 4,
+   "do_chinh_xac": 0.6929,
+   "di_khu_vuc": 0.9801,
+   "di_gioi_tinh": 0.9853
+  },
+  {
+   "hat": 5,
+   "do_chinh_xac": 0.6919,
+   "di_khu_vuc": 0.9658,
+   "di_gioi_tinh": 0.9885
+  },
+  {
+   "hat": 6,
+   "do_chinh_xac": 0.6837,
+   "di_khu_vuc": 0.9626,
+   "di_gioi_tinh": 0.9917
+  },
+  {
+   "hat": 7,
+   "do_chinh_xac": 0.6909,
+   "di_khu_vuc": 0.9821,
+   "di_gioi_tinh": 0.9892
+  },
+  {
+   "hat": 8,
+   "do_chinh_xac": 0.6909,
+   "di_khu_vuc": 0.9788,
+   "di_gioi_tinh": 0.9776
+  },
+  {
+   "hat": 9,
+   "do_chinh_xac": 0.6909,
+   "di_khu_vuc": 0.9788,
+   "di_gioi_tinh": 0.9776
+  },
+  {
+   "hat": 10,
+   "do_chinh_xac": 0.696,
+   "di_khu_vuc": 0.956,
+   "di_gioi_tinh": 0.9498
+  },
+  {
+   "hat": 11,
+   "do_chinh_xac": 0.6899,
+   "di_khu_vuc": 0.9743,
+   "di_gioi_tinh": 0.9916
+  },
+  {
+   "hat": 12,
+   "do_chinh_xac": 0.694,
+   "di_khu_vuc": 0.9671,
+   "di_gioi_tinh": 0.9802
+  },
+  {
+   "hat": 13,
+   "do_chinh_xac": 0.696,
+   "di_khu_vuc": 0.9721,
+   "di_gioi_tinh": 0.9797
+  },
+  {
+   "hat": 14,
+   "do_chinh_xac": 0.694,
+   "di_khu_vuc": 0.9671,
+   "di_gioi_tinh": 0.9802
+  },
+  {
+   "hat": 15,
+   "do_chinh_xac": 0.6929,
+   "di_khu_vuc": 0.9743,
+   "di_gioi_tinh": 0.9737
+  },
+  {
+   "hat": 16,
+   "do_chinh_xac": 0.694,
+   "di_khu_vuc": 0.9611,
+   "di_gioi_tinh": 0.9926
+  },
+  {
+   "hat": 17,
+   "do_chinh_xac": 0.6909,
+   "di_khu_vuc": 0.9788,
+   "di_gioi_tinh": 0.9776
+  },
+  {
+   "hat": 18,
+   "do_chinh_xac": 0.6929,
+   "di_khu_vuc": 0.9743,
+   "di_gioi_tinh": 0.9737
+  },
+  {
+   "hat": 19,
+   "do_chinh_xac": 0.6919,
+   "di_khu_vuc": 0.9558,
+   "di_gioi_tinh": 0.9637
+  },
+  {
+   "hat": 20,
+   "do_chinh_xac": 0.695,
+   "di_khu_vuc": 0.956,
+   "di_gioi_tinh": 0.9477
+  }
+ ],
+ "tap": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "so_lat": 85,
+ "it_phan_biet_nhat": 7,
+ "di_khu_vuc_min": 0.9558,
+ "di_khu_vuc_max": 0.9821,
+ "di_gioi_min": 0.9477,
+ "di_gioi_max": 0.9926
+}
