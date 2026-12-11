@@ -22,7 +22,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 | Chu trình 2 · Đo công bằng                       | @nguyenquangtiep | @NguyenQuangDao  | @uscalurn        |
 | Chu trình 3 · Thư từ chối                        | @NguyenQuangDao  | @uscalurn        | @nguyenquangtiep |
 | Lab 10                                                | @uscalurn        | @NguyenQuangDao  | @nguyenquangtiep |
-| Checkpoint 2 · người trình bày nếu được gọi | @NguyenQuangDao  |                  |                  |
+| Checkpoint 2| @NguyenQuangDao  |                  |                  |
 
 ## INDIVIDUAL
 
